@@ -1,0 +1,20 @@
+name = "free-thinkers-club"
+main = "worker/index.js"
+compatibility_date = "2024-08-01"
+compatibility_flags = ["nodejs_compat"]
+
+[assets]
+directory = "./frontend"
+binding = "ASSETS"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "free-thinkers-club"
+database_id = "REPLACE_AFTER_CREATING_D1"
+
+[[r2_buckets]]
+binding = "PDFS"
+bucket_name = "free-thinkers-pdfs"
+
+[vars]
+ADMIN_USERNAME = "TedJ"

@@ -1,0 +1,13 @@
+# Render Blueprint — one web service (frontend + API + admin)
+# https://github.com/Tedj01/free-thinkers-club
+services:
+  - type: web
+    name: free-thinkers-club
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
